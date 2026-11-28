@@ -1,0 +1,927 @@
+{
+  "date": "2026-11-28",
+  "day": "Saturday",
+  "stories": [
+    {
+      "n": 1,
+      "first_reported": "2026-11-28",
+      "tag": "UKRAINE",
+      "headline": "Russia claims record 1,246 drones downed overnight",
+      "summary": "Russia's military claims 1,246 drones downed; unverified. Ukraine reported at least nine civilian deaths and proposed a Black Sea ceasefire.",
+      "color": "#B42318",
+      "source": "Reuters",
+      "confidence": "CLAIM",
+      "bignumber": "1,246",
+      "featured": true,
+      "regions": [
+        "Ukraine",
+        "Russia"
+      ],
+      "full_headline": "Russia claims record 1,246 drones downed overnight",
+      "detail": "Russia's Defence Ministry said air defences shot down 1,246 Ukrainian drones overnight, over 400 headed for Moscow — a claim that could not be independently verified; Ukraine reported at least nine civilians killed and proposed a Black Sea ceasefire to let food exports flow."
+    },
+    {
+      "n": 2,
+      "first_reported": "2026-11-28",
+      "tag": "TAIWAN",
+      "headline": "Taiwan votes in local elections, backs nuclear revival",
+      "summary": "Voters chose 11,051 local posts; the KMT held Taipei and New Taipei, while the nuclear referendum passed 7,434,677 to 4,557,768.",
+      "color": "#1D4ED8",
+      "source": "AP / Reuters",
+      "confidence": "CONFIRMED",
+      "bignumber": "7.43m",
+      "featured": true,
+      "regions": [
+        "Taiwan"
+      ],
+      "full_headline": "Taiwan votes in local elections, backs nuclear revival",
+      "detail": "Voters chose 11,051 local posts; the KMT held Taipei and New Taipei while the DPP nearly doubled the constituencies it controls; the nuclear-power referendum passed 7,434,677 to 4,557,768."
+    },
+    {
+      "n": 3,
+      "first_reported": "2026-11-28",
+      "tag": "US–IRAN",
+      "headline": "US disables ship it says tried to breach Iran blockade",
+      "summary": "US Central Command said an aircraft disabled the Palau-flagged Pacific Archer; it was the second such action. Iran said it shot down a drone.",
+      "color": "#7C3AED",
+      "source": "CBS / PBS",
+      "confidence": "REPORTED",
+      "bignumber": "2nd",
+      "featured": true,
+      "regions": [
+        "United States",
+        "Iran",
+        "Palau",
+        "Strait of Hormuz"
+      ],
+      "full_headline": "US disables ship it says tried to breach Iran blockade",
+      "detail": "US Central Command said an aircraft struck the Palau-flagged Pacific Archer with precision munitions, disabling its propulsion — the second such action; Iran said it shot down a reconnaissance drone over the Strait of Hormuz."
+    },
+    {
+      "n": 4,
+      "first_reported": "2026-11-28",
+      "tag": "AFGHANISTAN",
+      "headline": "Blast beside school in Kunar kills 10, wounds about 110",
+      "summary": "An explosion at a mining-explosives depot beside a school in Asadabad killed 10, most of them students, and wounded about 110.",
+      "color": "#EA580C",
+      "source": "AP / Reuters / BBC",
+      "confidence": "REPORTED",
+      "bignumber": "110",
+      "featured": true,
+      "regions": [
+        "Afghanistan"
+      ],
+      "full_headline": "Blast beside school in Kunar kills 10, wounds about 110",
+      "detail": "An explosion at a mining-explosives depot beside a school in Asadabad killed 10 people, most of them students, and wounded about 110 on Saturday morning; Taliban officials blamed negligence at the depot."
+    },
+    {
+      "n": 5,
+      "first_reported": "2026-11-28",
+      "tag": "AUSTRALIA",
+      "headline": "Conservatives win Victoria landslide, ending 12 years of Labor",
+      "summary": "The Coalition won a majority; Ben Carroll conceded and lost his seat. Jess Wilson is Victoria's first woman to win the premiership at an election.",
+      "color": "#059669",
+      "source": "ABC / The Guardian",
+      "confidence": "CONFIRMED",
+      "bignumber": "12 yrs",
+      "featured": true,
+      "regions": [
+        "Australia"
+      ],
+      "full_headline": "Conservatives win Victoria landslide, ending 12 years of Labor",
+      "detail": "The Liberal-National Coalition won a majority; Labor premier Ben Carroll conceded and lost his own seat; Liberal leader Jess Wilson becomes the first woman to win the premiership at an election."
+    },
+    {
+      "n": 6,
+      "first_reported": "2026-11-28",
+      "tag": "USA",
+      "headline": "US stocks surge in Black Friday half-session",
+      "summary": "The Dow rose 1.19% to 50,780, the S&P 500 gained 1.61% and Nasdaq jumped 2.31%; investors bought back beaten-down AI shares.",
+      "color": "#0891B2",
+      "source": "Reuters",
+      "confidence": "REPORTED",
+      "bignumber": "50,780",
+      "featured": true,
+      "regions": [
+        "United States"
+      ],
+      "full_headline": "US stocks surge in Black Friday half-session",
+      "detail": "The Dow rose 1.19% to 50,780, the S&P 500 gained 1.61% and the Nasdaq jumped 2.31% — the best week in over a year as investors bought back beaten-down AI shares."
+    },
+    {
+      "n": 7,
+      "first_reported": "2026-11-28",
+      "tag": "CHINA",
+      "headline": "China stocks: best day in two years",
+      "summary": "Shanghai +3.7%; STAR 50 +15%.",
+      "color": "#DC2626",
+      "source": "Reuters",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "China"
+      ],
+      "full_headline": "Chinese stocks post biggest one-day jump in two years",
+      "detail": "CSI 300's largest single-day gain since 2024; Shanghai +3.7%, STAR 50 +15% after a rare midday statement pledging market support."
+    },
+    {
+      "n": 8,
+      "first_reported": "2026-11-28",
+      "tag": "ENERGY",
+      "headline": "Brent nears $97 before OPEC+ meeting",
+      "summary": "OPEC+ meets on 29 November.",
+      "color": "#D97706",
+      "source": "Economic Times",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [],
+      "full_headline": "Brent crude nears $97 as OPEC+ prepares to meet",
+      "detail": "Brent approached $97 a barrel; OPEC+ meets 29 Nov, delegates considering unchanged quotas."
+    },
+    {
+      "n": 9,
+      "first_reported": "2026-11-28",
+      "tag": "MYANMAR",
+      "headline": "Myanmar wedding airstrike kills about 20",
+      "summary": "Witnesses say children were killed.",
+      "color": "#9333EA",
+      "source": "Al Jazeera / SCMP",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Myanmar"
+      ],
+      "full_headline": "Airstrike on wedding venue kills about 20",
+      "detail": "Witnesses said about 20 died, including children; a rights group put the toll at 21+, blaming the military."
+    },
+    {
+      "n": 10,
+      "first_reported": "2026-11-28",
+      "tag": "SPAIN",
+      "headline": "Spain votes Sunday; right leads polls",
+      "summary": "PP + Vox seen above 176 seats.",
+      "color": "#2563EB",
+      "source": "Reuters / Guardian",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Spain"
+      ],
+      "full_headline": "Spain votes Sunday in snap election, right bloc leading polls",
+      "detail": "Final polls put the PP ahead of Sánchez's Socialists, Vox third; PP+Vox combined seen above the 176 seats needed to govern."
+    },
+    {
+      "n": 11,
+      "first_reported": "2026-11-28",
+      "tag": "ISRAEL",
+      "headline": "Netanyahu offers Eisenkot first PM turn",
+      "summary": "Rotating-premiership offer unaccepted.",
+      "color": "#4F46E5",
+      "source": "France 24 / Al Jazeera",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Israel"
+      ],
+      "full_headline": "Netanyahu offers rotating premiership to Eisenkot",
+      "detail": "Caretaker PM said he would let opposition leader Eisenkot serve first in a rotating premiership after three weeks of unity talks; not yet accepted."
+    },
+    {
+      "n": 12,
+      "first_reported": "2026-11-28",
+      "tag": "GAZA",
+      "headline": "Gaza clinic strike kills two MSF guards",
+      "summary": "MSF staff deaths in Gaza reach 17.",
+      "color": "#BE123C",
+      "source": "France 24 / BBC",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Gaza"
+      ],
+      "full_headline": "Israeli strike kills two MSF staff outside Gaza City clinic",
+      "detail": "Strike late Friday killed two security guards; MSF staff killed in Gaza now 17; military said the men were Hamas members, which MSF rejects."
+    },
+    {
+      "n": 13,
+      "first_reported": "2026-11-28",
+      "tag": "SAUDI/YEMEN",
+      "headline": "Saudis intercept four Houthi missiles",
+      "summary": "Riyadh targeted; no casualties reported.",
+      "color": "#16A34A",
+      "source": "Reuters",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Saudi Arabia",
+        "Yemen"
+      ],
+      "full_headline": "Saudi defences intercept Houthi missiles aimed at Riyadh",
+      "detail": "Four missiles intercepted, no casualties reported; Houthi media said Saudi strikes on Sanaa wounded at least 15."
+    },
+    {
+      "n": 14,
+      "first_reported": "2026-11-28",
+      "tag": "FALKLANDS",
+      "headline": "Falklands: bid to halt drilling rejected",
+      "summary": "ITLOS: no sovereignty jurisdiction.",
+      "color": "#0F766E",
+      "source": "BBC / CBS",
+      "confidence": "CONFIRMED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Falkland Islands",
+        "Argentina"
+      ],
+      "full_headline": "Tribunal rejects Argentina's bid to halt Falklands oil drilling",
+      "detail": "ITLOS voted 18–3 it lacked jurisdiction over sovereignty; Milei said it is not the last word and announced arbitration."
+    },
+    {
+      "n": 15,
+      "first_reported": "2026-11-28",
+      "tag": "PALESTINE",
+      "headline": "Eight countries urge PA elections",
+      "summary": "Legislative, presidential votes: Q1 2027.",
+      "color": "#15803D",
+      "source": "Reuters",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Palestine",
+        "Australia",
+        "Belgium",
+        "Canada",
+        "France",
+        "Luxembourg",
+        "Norway",
+        "Poland",
+        "United Kingdom"
+      ],
+      "full_headline": "Eight countries urge Palestinian Authority to hold elections by early 2027",
+      "detail": "Foreign ministers of Australia, Belgium, Canada, France, Luxembourg, Norway, Poland and the UK called for legislative and presidential elections in Q1 2027."
+    },
+    {
+      "n": 16,
+      "first_reported": "2026-11-28",
+      "tag": "ALBANIA",
+      "headline": "Tirana student protest turns violent",
+      "summary": "Independence Day clashes injure 30.",
+      "color": "#E11D48",
+      "source": "Reuters / AP",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Albania"
+      ],
+      "full_headline": "Student-led protest turns violent in Tirana on Independence Day",
+      "detail": "Demonstrators threw stones and petrol bombs; police used water cannon, tear gas and rubber bullets; 30 people injured."
+    },
+    {
+      "n": 17,
+      "first_reported": "2026-11-28",
+      "tag": "FRANCE",
+      "headline": "France marches draw sharply fewer",
+      "summary": "44,500 march; 12,500 in Paris.",
+      "color": "#0284C7",
+      "source": "Reuters",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "France"
+      ],
+      "full_headline": "Turnout down sharply at largely peaceful marches across France",
+      "detail": "44,500 took part including 12,500 in Paris, with about 70,000 security forces deployed."
+    },
+    {
+      "n": 18,
+      "first_reported": "2026-11-28",
+      "tag": "ESTONIA",
+      "headline": "Estonia to shut five Russia crossings",
+      "summary": "Road-border closures start 1 December.",
+      "color": "#1E40AF",
+      "source": "Euronews",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Estonia",
+        "Russia",
+        "Latvia"
+      ],
+      "full_headline": "Estonia to close all five road crossings with Russia on 1 December",
+      "detail": "Citing security, as long queues formed at the border; NATO jets scrambled after a drone briefly entered Latvian airspace."
+    },
+    {
+      "n": 19,
+      "first_reported": "2026-11-28",
+      "tag": "DR CONGO",
+      "headline": "Uganda to withdraw from Lubero, DRC",
+      "summary": "Army blames militia attacks.",
+      "color": "#65A30D",
+      "source": "France 24",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "DR Congo",
+        "Uganda"
+      ],
+      "full_headline": "Uganda to pull troops from Lubero in DR Congo",
+      "detail": "Army says it will withdraw, accusing militias apparently allied with Congo's government of stepping up attacks."
+    },
+    {
+      "n": 20,
+      "first_reported": "2026-11-28",
+      "tag": "MEXICO",
+      "headline": "Mexico complains over DEA tip lines",
+      "summary": "Sheinbaum: foreign interference.",
+      "color": "#047857",
+      "source": "Euronews / PBS",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Mexico",
+        "United States"
+      ],
+      "full_headline": "Mexico files formal complaint over DEA cartel tip lines",
+      "detail": "Sheinbaum called the anonymous DEA tip lines foreign interference; others welcomed them."
+    },
+    {
+      "n": 21,
+      "first_reported": "2026-11-28",
+      "tag": "COSTA RICA",
+      "headline": "Costa Rica bars Francesca Albanese",
+      "summary": "UN rapporteur departs for Mexico.",
+      "color": "#059669",
+      "source": "Guardian / Le Monde",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Costa Rica",
+        "Mexico"
+      ],
+      "full_headline": "Costa Rica bars UN rapporteur Francesca Albanese",
+      "detail": "Denied entry on national-security grounds; she left for Mexico, and a former president criticised the ban."
+    },
+    {
+      "n": 22,
+      "first_reported": "2026-11-28",
+      "tag": "ALGERIA",
+      "headline": "Algerians vote in local elections",
+      "summary": "24m+ eligible; turnout 21.9% at 16:00.",
+      "color": "#0D9488",
+      "source": "APS / Xinhua",
+      "confidence": "CONFIRMED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Algeria"
+      ],
+      "full_headline": "Algerians vote in local elections",
+      "detail": "Over 24m eligible for municipal and provincial assemblies; turnout 21.9% for communes by 16:00."
+    },
+    {
+      "n": 23,
+      "first_reported": "2026-11-28",
+      "tag": "NIGERIA",
+      "headline": "Nigeria holds nationwide mock vote",
+      "summary": "17,676 polling units in all 36 states.",
+      "color": "#15803D",
+      "source": "Punch",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Nigeria"
+      ],
+      "full_headline": "Nigeria's INEC holds nationwide mock election",
+      "detail": "Mock accreditation and result upload across 17,676 polling units in all 36 states ahead of 16 Jan 2027 elections."
+    },
+    {
+      "n": 24,
+      "first_reported": "2026-11-28",
+      "tag": "DR CONGO",
+      "headline": "Ebola baby cured after parents die",
+      "summary": "Beni hospital discharges 14-day-old.",
+      "color": "#84CC16",
+      "source": "Taarifa",
+      "confidence": "CONFIRMED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "DR Congo"
+      ],
+      "full_headline": "Two-week-old baby cured of Ebola after both parents died",
+      "detail": "Beni hospital announced the 14-day-old was cured; one of two patients discharged from the Beni treatment centre."
+    },
+    {
+      "n": 25,
+      "first_reported": "2026-11-28",
+      "tag": "BURKINA FASO",
+      "headline": "Burkina Faso: 9,800+ GBV cases in 2025",
+      "summary": "Report cited in 2026 activism drive.",
+      "color": "#A16207",
+      "source": "Burkina24",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Burkina Faso"
+      ],
+      "full_headline": "More than 9,800 gender-based violence cases recorded in 2025",
+      "detail": "Report cited as the IPBF mobilised for the 16 Days of Activism 2026 campaign."
+    },
+    {
+      "n": 26,
+      "first_reported": "2026-11-28",
+      "tag": "INDIA",
+      "headline": "'Aquí' wins IFFI Golden Peacock",
+      "summary": "French-Portuguese film wins in Goa.",
+      "color": "#EA580C",
+      "source": "PIB India",
+      "confidence": "CONFIRMED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "India",
+        "France",
+        "Portugal"
+      ],
+      "full_headline": "French-Portuguese film 'Aquí' wins Golden Peacock at IFFI 2026",
+      "detail": "57th IFFI closed in Goa; Rishab Shetty won Best Actor for 'Kantara: A Legend – Chapter 1'."
+    },
+    {
+      "n": 27,
+      "first_reported": "2026-11-28",
+      "tag": "THAILAND",
+      "headline": "Thailand to ban mining-chemical exports",
+      "summary": "For Myanmar rare-earth mines; Monday.",
+      "color": "#7E22CE",
+      "source": "Bloomberg / Bangkok Post",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Thailand",
+        "Myanmar"
+      ],
+      "full_headline": "Thailand to ban exports of chemicals used in Myanmar rare-earth mining",
+      "detail": "PM Anutin announced a ban from Monday after elevated arsenic in northern rivers including the Kok, Sai and Ruak."
+    },
+    {
+      "n": 28,
+      "first_reported": "2026-11-28",
+      "tag": "MALAYSIA",
+      "headline": "Malaysia PM postpones two visits",
+      "summary": "Bangladesh, Thailand trips delayed.",
+      "color": "#0369A1",
+      "source": "Business Standard / UNB",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Malaysia",
+        "Bangladesh",
+        "Thailand"
+      ],
+      "full_headline": "Malaysian PM postpones planned visit to Bangladesh and Thailand",
+      "detail": "Anwar Ibrahim's 7–8 Dec visits postponed; the Dhaka visit will be rescheduled."
+    },
+    {
+      "n": 29,
+      "first_reported": "2026-11-28",
+      "tag": "THAILAND",
+      "headline": "Tsutaya Thailand sets opening record",
+      "summary": "One Bangkok sales: 1.8m baht.",
+      "color": "#DB2777",
+      "source": "Bangkok Post",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Thailand"
+      ],
+      "full_headline": "Tsutaya Thailand sets global opening-day sales record",
+      "detail": "First Thai branch at One Bangkok took 1.8m baht on opening day, the chain's highest."
+    },
+    {
+      "n": 30,
+      "first_reported": "2026-11-28",
+      "tag": "AUSTRALIA",
+      "headline": "Storms flood eastern Australia",
+      "summary": "Gold Coast: 116mm+ rain in hours.",
+      "color": "#0EA5E9",
+      "source": "AAP",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Australia"
+      ],
+      "full_headline": "Heavy rain and storms flood eastern Australia",
+      "detail": "Cars underwater on the Gold Coast after 116mm+ in hours; Victoria SES took 620 calls by 16:00."
+    },
+    {
+      "n": 31,
+      "first_reported": "2026-11-28",
+      "tag": "CRICKET",
+      "headline": "Australia drop Lyon for NZ Tests",
+      "summary": "Off-spinner has 577 Test wickets.",
+      "color": "#1D4ED8",
+      "source": "AP",
+      "confidence": "CONFIRMED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Australia",
+        "New Zealand"
+      ],
+      "full_headline": "Australia drop Nathan Lyon for New Zealand Tests",
+      "detail": "Lyon dropped after 577 Test wickets; NZ recall Will O'Rourke for the four-Test series from 9 Dec."
+    },
+    {
+      "n": 32,
+      "first_reported": "2026-11-28",
+      "tag": "FOOTBALL",
+      "headline": "Brentford beat Man United 4–0 away",
+      "summary": "First Old Trafford win since 1937.",
+      "color": "#DC2626",
+      "source": "Reuters",
+      "confidence": "CONFIRMED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "United Kingdom"
+      ],
+      "full_headline": "Brentford thrash Manchester United 4-0 at Old Trafford",
+      "detail": "Callum Wilson scored twice; Brentford's first win at Old Trafford since 1937."
+    },
+    {
+      "n": 33,
+      "first_reported": "2026-11-28",
+      "tag": "USA",
+      "headline": "US online spending reaches $82.5bn",
+      "summary": "Adobe: first 22 days of November.",
+      "color": "#0891B2",
+      "source": "Adobe via CNBC TV18",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "United States"
+      ],
+      "full_headline": "US online spending hits $82.5bn in first 22 days of November",
+      "detail": "Adobe: online sales up 9.1% year on year; Black Friday alone estimated at $12.9bn."
+    },
+    {
+      "n": 34,
+      "first_reported": "2026-11-28",
+      "tag": "USA",
+      "headline": "Anthropic rebounds above $83 IPO price",
+      "summary": "Shares recover after closing below.",
+      "color": "#7C3AED",
+      "source": "CNBC TV18",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "United States"
+      ],
+      "full_headline": "Anthropic shares climb back above $83 IPO price",
+      "detail": "Shares recovered above the IPO price after closing below it following the largest IPO in history."
+    },
+    {
+      "n": 35,
+      "first_reported": "2026-11-28",
+      "tag": "JAPAN",
+      "headline": "Japan AI bill would add penalties",
+      "summary": "Cyber safeguards; bill goes to Diet.",
+      "color": "#DB2777",
+      "source": "CASRAI",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Japan"
+      ],
+      "full_headline": "Japan AI panel outlines bill adding penalties to AI law",
+      "detail": "Bill adds penalties and cyberattack safeguards for advanced AI providers, to go to the Diet."
+    },
+    {
+      "n": 36,
+      "first_reported": "2026-11-28",
+      "tag": "SCIENCE",
+      "headline": "Caltech nanorobots: 5x more brain drug",
+      "summary": "Light-driven; tested in mice.",
+      "color": "#9333EA",
+      "source": "Patent Magazine",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "United States"
+      ],
+      "full_headline": "Caltech light-driven nanorobots deliver 5x more drug into the brain",
+      "detail": "In mice with glioblastoma, light-activated robots delivered about five times more medication than switched-off versions."
+    },
+    {
+      "n": 37,
+      "first_reported": "2026-11-28",
+      "tag": "FINLAND",
+      "headline": "Fortum recycles battery-grade metals",
+      "summary": "Nickel and cobalt; buyer tests begin.",
+      "color": "#16A34A",
+      "source": "Patent Magazine",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Finland"
+      ],
+      "full_headline": "Fortum produces battery-grade nickel and cobalt from recycled cells",
+      "detail": "First time the recycler reached battery grade for outside buyers; customers now testing samples."
+    },
+    {
+      "n": 38,
+      "first_reported": "2026-11-28",
+      "tag": "GERMANY",
+      "headline": "Mahle parking system charges at 11 kW",
+      "summary": "Inductive floor pad; BMW iX3 tests.",
+      "color": "#475569",
+      "source": "Patent Magazine",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "Germany"
+      ],
+      "full_headline": "Mahle system parks a car over a floor pad to charge at 11 kW",
+      "detail": "Park & Charge Pilot combines autonomous parking with inductive charging; testing with BMW in an iX3."
+    },
+    {
+      "n": 39,
+      "first_reported": "2026-11-28",
+      "tag": "UK",
+      "headline": "Oxford college defends 100 MW centre",
+      "summary": "St Cross: science, not AI content.",
+      "color": "#1E3A8A",
+      "source": "CASRAI",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "United Kingdom"
+      ],
+      "full_headline": "Oxford college defends planned 100 MW data centre",
+      "detail": "St Cross College says the facility serves science, not AI content generation."
+    },
+    {
+      "n": 40,
+      "first_reported": "2026-11-28",
+      "tag": "USA",
+      "headline": "US Manchester University: $5m AI grant",
+      "summary": "Lilly funds academics and operations.",
+      "color": "#0F766E",
+      "source": "CASRAI",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "United States"
+      ],
+      "full_headline": "Manchester University gets $5m Lilly grant for AI in higher education",
+      "detail": "Grant to advance artificial intelligence across academics and operations."
+    },
+    {
+      "n": 41,
+      "first_reported": "2026-11-28",
+      "tag": "INDIA",
+      "headline": "Indian rupee closes at 92.99 per dollar",
+      "summary": "Down from 92.44 on dollar demand.",
+      "color": "#B45309",
+      "source": "Economic Times",
+      "confidence": "REPORTED",
+      "bignumber": "",
+      "featured": false,
+      "regions": [
+        "India"
+      ],
+      "full_headline": "Rupee closes at 92.99 per dollar",
+      "detail": "Down from 92.44 as month-end dollar demand and higher commodity prices weighed."
+    }
+  ],
+  "timeline": [
+    {
+      "time": "00:00",
+      "event": "Taiwan polls open\n08:00 Taipei"
+    },
+    {
+      "time": "03:30",
+      "event": "Kunar depot blast\nAsadabad"
+    },
+    {
+      "time": "05:00",
+      "event": "Victoria SES logs\n620 calls"
+    },
+    {
+      "time": "07:00",
+      "event": "Algeria polls open\n08:00 Algiers"
+    },
+    {
+      "time": "12:00",
+      "event": "Taiwan polls close\ncount begins"
+    },
+    {
+      "time": "15:00",
+      "event": "Algeria turnout\n21.9%"
+    },
+    {
+      "time": "16:00",
+      "event": "Nigeria mock election\nnationwide"
+    },
+    {
+      "time": "19:00",
+      "event": "Saudis intercept\n4 Houthi missiles"
+    }
+  ],
+  "pins": [
+    {
+      "n": 4,
+      "location": "Kunar, Afghanistan",
+      "x": 0.6969444444444445,
+      "y": 0.34551724137931034,
+      "longitude": 70.9,
+      "latitude": 34.9
+    },
+    {
+      "n": 1,
+      "location": "Kyiv–Moscow",
+      "x": 0.5944444444444444,
+      "y": 0.22758620689655173,
+      "longitude": 34.0,
+      "latitude": 52.0
+    },
+    {
+      "n": 3,
+      "location": "Strait of Hormuz",
+      "x": 0.6566666666666667,
+      "y": 0.4027586206896552,
+      "longitude": 56.4,
+      "latitude": 26.6
+    },
+    {
+      "n": 2,
+      "location": "Taipei",
+      "x": 0.8375,
+      "y": 0.41379310344827586,
+      "longitude": 121.5,
+      "latitude": 25.0
+    },
+    {
+      "n": 5,
+      "location": "Melbourne",
+      "x": 0.9027777777777778,
+      "y": 0.8468965517241379,
+      "longitude": 145.0,
+      "latitude": -37.8
+    },
+    {
+      "n": 10,
+      "location": "Madrid",
+      "x": 0.4897222222222223,
+      "y": 0.30758620689655175,
+      "longitude": -3.7,
+      "latitude": 40.4
+    },
+    {
+      "n": 9,
+      "location": "Myanmar wedding venue",
+      "x": 0.7666666666666667,
+      "y": 0.4482758620689655,
+      "longitude": 96.0,
+      "latitude": 20.0
+    },
+    {
+      "n": 14,
+      "location": "Falkland Islands",
+      "x": 0.33611111111111114,
+      "y": 0.9427586206896551,
+      "longitude": -59.0,
+      "latitude": -51.7
+    },
+    {
+      "n": 11,
+      "location": "Tel Aviv",
+      "x": 0.5966666666666667,
+      "y": 0.36482758620689654,
+      "longitude": 34.8,
+      "latitude": 32.1
+    },
+    {
+      "n": 12,
+      "location": "Gaza City",
+      "x": 0.5958333333333333,
+      "y": 0.3689655172413793,
+      "longitude": 34.5,
+      "latitude": 31.5
+    },
+    {
+      "n": 13,
+      "location": "Riyadh",
+      "x": 0.6297222222222222,
+      "y": 0.4158620689655172,
+      "longitude": 46.7,
+      "latitude": 24.7
+    },
+    {
+      "n": 16,
+      "location": "Tirana",
+      "x": 0.555,
+      "y": 0.3013793103448276,
+      "longitude": 19.8,
+      "latitude": 41.3
+    }
+  ],
+  "excluded": [
+    "Germany's 2027 budget — Bundestag vote Fri 27 Nov",
+    "New Zealand final election count — finalised 27 Nov",
+    "Kenya Ebola-quarantine court ruling — 26 Nov",
+    "WHO measles report — 27 Nov",
+    "Global Carbon Budget — released 10 Nov",
+    "Hong Kong Tai Po fire — 26 Nov 2025",
+    "Australia 5 GW wind/solar tender — opened 27 Nov"
+  ],
+  "sources": [
+    "Reuters",
+    "AP",
+    "AFP",
+    "BBC",
+    "CNN",
+    "Al Jazeera",
+    "ABC",
+    "The Guardian",
+    "Euronews",
+    "Bloomberg"
+  ],
+  "note": "Real world news of 28 November 2026, verified 28 Nov 2026 against Reuters, AP, AFP, BBC, CNN, Al Jazeera and others. Friday-session US/China market moves and the Gaza clinic strike counted per the first-reported rule.",
+  "regions": [
+    "Afghanistan",
+    "Albania",
+    "Algeria",
+    "Argentina",
+    "Australia",
+    "Bangladesh",
+    "Belgium",
+    "Burkina Faso",
+    "Canada",
+    "China",
+    "Costa Rica",
+    "DR Congo",
+    "Estonia",
+    "Falkland Islands",
+    "Finland",
+    "France",
+    "Gaza",
+    "Germany",
+    "India",
+    "Iran",
+    "Israel",
+    "Japan",
+    "Latvia",
+    "Luxembourg",
+    "Malaysia",
+    "Mexico",
+    "Myanmar",
+    "New Zealand",
+    "Nigeria",
+    "Norway",
+    "Palau",
+    "Palestine",
+    "Poland",
+    "Portugal",
+    "Russia",
+    "Saudi Arabia",
+    "Spain",
+    "Strait of Hormuz",
+    "Taiwan",
+    "Thailand",
+    "Uganda",
+    "Ukraine",
+    "United Kingdom",
+    "United States",
+    "Yemen"
+  ]
+}
